@@ -130,3 +130,22 @@ v25 update:
 - Restored core-team contributor photos on team.html.
 - Embedded team photos directly into the page so local testing by opening index.html/team.html will not lose images if asset paths are not loaded correctly.
 - Kept Fariborz Sharifi's portrait in full-face/no-chin-crop mode.
+
+
+v26 update:
+- Removed the standards-page note about standards reference / certification claim.
+
+
+v28 update:
+- Rebuilt from the uploaded v26 package and kept only English/Farsi language support.
+- Added project-level mini photo slideshows to the Projects page using the supplied New Projects Gallery folders.
+- Added the 2008 / 1387 National Project: Fire Display Towers at Ab-o-Atash Park, including supplied project photos.
+- Added TAKSAM ATEX/IECEx Explosion-Proof Control Systems, Equipment, and Station Switchboards to Products and created a catalog/details page.
+- Added the Explosion-Proof Control System photo to the homepage motion background and homepage slideshow.
+- Removed visible preview/placeholder notes from the Standards page, catalog pages, and contact form.
+
+
+v29 update:
+- Fixed the Farsi trusted-companies logo area so the rolling client logos remain visible.
+- Replaced the EX catalog split-page display with the supplied one-page PDF catalog rendered as a single image.
+- Removed the English/Farsi legacy-catalog explanatory note above the EX catalog.

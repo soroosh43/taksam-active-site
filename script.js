@@ -78,3 +78,20 @@ const body=document.body;const btn=document.getElementById('langToggle');const y
     runCounters();
   }
 })();
+
+
+// v28 project-page mini slideshows
+(function(){
+  const shows=[...document.querySelectorAll('.project-slideshow')];
+  if(!shows.length) return;
+  shows.forEach((show, showIndex)=>{
+    const slides=[...show.querySelectorAll('.project-slide')];
+    if(slides.length<2) return;
+    let idx=0;
+    function rotate(){
+      idx=(idx+1)%slides.length;
+      slides.forEach((s,n)=>s.classList.toggle('active',n===idx));
+    }
+    setInterval(rotate, 3600 + (showIndex%5)*350);
+  });
+})();
